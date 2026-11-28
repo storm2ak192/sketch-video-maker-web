@@ -1,6 +1,7 @@
 import { StrictMode, useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Toaster } from "sonner";
+import "@/client/styles/app.css";
 import { useThemePreference } from "@/client/lib/theme";
 import { ProjectsPage } from "@/client/pages/ProjectsPage";
 import { ProjectPage } from "@/client/pages/ProjectPage";
