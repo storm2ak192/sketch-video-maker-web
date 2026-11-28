@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Sketch Video Maker</title>
+    <script>
+      (() => {
+        try {
+          var m = /(?:^|;\s*)everyapp-theme=(system|light|dark)(?:;|$)/.exec(document.cookie);
+          var p = m ? m[1] : null;
+          if (!p) p = window.localStorage.getItem("theme-preference");
+          var t;
+          if (p === "light") t = "openseo";
+          else if (p === "dark") t = "openseo-dark";
+          else t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "openseo-dark" : "openseo";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch {
+          document.documentElement.setAttribute("data-theme", "openseo");
+        }
+      })();
+    </script>
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-OS1wIgo4.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
